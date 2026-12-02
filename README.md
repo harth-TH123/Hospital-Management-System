@@ -46,7 +46,7 @@ addDoctor(...)
 The displayInfo() function is redefined in both Patient and Doctor classes.
 
 7. Access Modifiers
-8. 
+ 
 The project uses:
 
 
