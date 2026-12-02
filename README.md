@@ -33,11 +33,13 @@ The Patient and Doctor classes inherit from the Person class.
 
 class Patient : public Person
 class Doctor : public Person
+
 5. Function Overloading
 The Hospital class contains overloaded functions:
 
 addPatient(...)
 addDoctor(...)
+
 6. Function Overriding
 The displayInfo() function is redefined in both Patient and Doctor classes.
 
