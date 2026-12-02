@@ -32,12 +32,14 @@ Each class includes constructors and destructors for object initialization and c
 The Patient and Doctor classes inherit from the Person class.
 
 class Patient : public Person
+
 class Doctor : public Person
 
 5. Function Overloading
 The Hospital class contains overloaded functions:
 
 addPatient(...)
+
 addDoctor(...)
 
 6. Function Overriding
