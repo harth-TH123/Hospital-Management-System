@@ -56,11 +56,4 @@ protected
 
 public
 
-Project Structure
 
-Hospital-Management-System
-│
-
-├── main.cpp
-
-└── README.md
