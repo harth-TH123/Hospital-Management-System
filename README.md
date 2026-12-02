@@ -15,9 +15,13 @@ OOP Concepts Applied
 The project uses several classes:
 
 Person
+
 Patient
+
 Doctor
+
 Hospital
+
 2. Encapsulation
 Data members are declared as private and accessed through public member functions.
 
