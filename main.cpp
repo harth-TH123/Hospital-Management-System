@@ -203,6 +203,10 @@ int main(){
 
             cout<<"Patient Name: ";
             cin>>name;
+            if (name.empty()){
+                cout<<"name must not be empty";
+                cin>>name;
+            }
 
             cout<<"Patient Age: ";
             cin>>age;
@@ -239,6 +243,10 @@ int main(){
 
             cout<<"Doctor Name: ";
             cin>>name;
+            if (name.empty()){
+                cout<<"name must not be empty";
+                cin>>name;
+            }
 
             cout<<"Doctor Age: ";
             cin>>age;
