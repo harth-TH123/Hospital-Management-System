@@ -1,59 +1,97 @@
-Hospital Management System
-Project Description
-The Hospital Management System is a simple C++ application developed using Object-Oriented Programming (OOP) concepts. The system allows users to manage patients and doctors in a hospital through a menu-driven interface.
+hospital management system
+1.project title and description
 
-Features
-Add a new patient.
-Display all patients.
-Add a new doctor.
-Display all doctors.
-Prevent duplicate Patient IDs.
-Prevent duplicate Doctor IDs.
-Simple console-based user interface.
-OOP Concepts Applied
-1. Classes and Objects
-The project uses several classes:
+project title: hospital management system
+
+the hospital management system is a simple c++ console-based application developed using object oriented programming (OOP) concepts
+
+the system allows users to add and display patient and doctor information through a menu driven interface it also prevents duplicate patient IDs and doctor IDs
+
+2.project objectives
+
+the main objectives of this project are:
+
+develop a simple hospital management system using c++
+apply object oriented programming concepts
+store and manage patient and doctor information
+prevent duplicate patient and doctor IDs
+provide a simple and clear user interface
+practice inheritance encapsulation polymorphism and function overloading
+3.(OOP) concepts applied
+1. classes and objects
+
+the project contains four classes:
 
 Person
-
 Patient
-
 Doctor
-
 Hospital
 
-2. Encapsulation
-Data members are declared as private and accessed through public member functions.
+objects are created to store and manage patient and doctor information
 
-3. Constructors and Destructors
-Each class includes constructors and destructors for object initialization and cleanup.
+2. encapsulation
 
-4. Inheritance
-The Patient and Doctor classes inherit from the Person class.
+data members are declared using private and protected access modifiers
+
+public member functions provide access to selected data
+
+3. constructors and destructors
+
+the Person Patient and Doctor classes contain default and parameterized constructors for object initialization
+
+these classes also have destructors and the Person class uses a virtual destructor
+
+4. inheritance
+
+the Patient and Doctor classes inherit from the Person class
 
 class Patient : public Person
-
 class Doctor : public Person
 
-5. Function Overloading
-The Hospital class contains overloaded functions:
+5. polymorphism and function overriding
 
-addPatient(...)
+the displayInfo() function is declared as virtual in the Person class
 
-addDoctor(...)
+the Patient and Doctor classes override this function using override
 
-6. Function Overriding
-The displayInfo() function is redefined in both Patient and Doctor classes.
+this supports polymorphism although the current program does not demonstrate runtime polymorphism through a base class pointer or reference
 
-7. Access Modifiers
- 
-The project uses:
+6. function overloading
 
+the Hospital class contains overloaded functions:
+
+addPatient()
+addDoctor()
+
+these functions have different parameter lists
+
+7. access modifiers
+
+the project uses three access modifiers:
 
 private
-
 protected
-
 public
+4.instructions for compiling and running
 
+step 1: save the source code as main.cpp
 
+step 2: open a terminal in the project folder
+
+step 3: compile the program using a c++ compiler:
+
+g++ -std=c++11 main.cpp -o hospital
+
+step 4: Run the program
+
+for windows:
+
+.\hospital.exe
+
+step 5: select an option from the menu:
+
+Add Patient
+Show Patients
+Add Doctor
+Show Doctors
+Exit
