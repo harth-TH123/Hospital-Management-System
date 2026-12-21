@@ -20,12 +20,12 @@ class Person{
             age=a;
         }
 
-        void displayInfo(){
+       virtual void displayInfo(){
             cout<<"Name: "<<name<<endl;
             cout<<"Age: "<<age<<endl;
         }
 
-        ~Person(){
+    virtual ~Person(){
         }
 };
 
@@ -57,7 +57,7 @@ class Patient :public Person{
         }
 
     // Overriding
-        void displayInfo(){
+        void displayInfo() override {
             cout<<"\n===== Patient Information =====\n";
             cout<<"Patient ID: "<<patientID<<endl;
             cout<<"Name: "<<name<<endl;
@@ -88,7 +88,7 @@ class Doctor : public Person{
             return doctorID;
         }
 
-        void displayInfo(){
+        void displayInfo() override {
             cout<<"\n===== Doctor Information =====\n";
             cout<<"Doctor ID: "<<doctorID <<endl;
             cout<<"Name: "<<name<<endl;
@@ -210,7 +210,7 @@ int main(){
 
             cout<<"Patient Age: ";
             cin>>age;
-            if(age<0 || age>100){
+            while(age<0 || age>100){
                 cout<<"\ninvalid age";
                 cout<<"\nEnter age again(1-100):";
                 cin>>age;
@@ -250,7 +250,7 @@ int main(){
 
             cout<<"Doctor Age: ";
             cin>>age;
-            if(age<0 || age>100){
+            while(age<0 || age>100){
                 cout<<"\ninvalid age";
                 cout<<"\nEnter age again(1-100):";
                 cin>>age;
